@@ -1,8 +1,8 @@
-#Kali Linux
+# Kali Linux
 
 This folder documents my journey learning Kali Linux as a platform for cybersecurity and penetration testing.
 
-##Topics
+## Topics
 
 - Introduction to Kali Linux
 
@@ -22,7 +22,7 @@ This folder documents my journey learning Kali Linux as a platform for cybersecu
 
 - Basic System Administration
 
-##Tools I Will Explore
+## Tools I Will Explore
 
 - Nmap
 
@@ -36,10 +36,10 @@ This folder documents my journey learning Kali Linux as a platform for cybersecu
 
 - John the Ripper
 
-#Practical Exercises
+# Practical Exercises
 
 I will document my Kali Linux commands, tool configurations, practical exercises and what I learn from each activity.
 
-#Progress
+# Progress
 
 Currently building my Kali Linux knowledge and practical skills.
